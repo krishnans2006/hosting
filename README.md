@@ -99,8 +99,10 @@ Secrets:
 ### Songless
 
 ```bash
-corepack pnpm install
-corepack pnpm run build
+pnpm install
+pnpm run build
+sudo mkdir -p /var/www/html/songless
+sudo cp -R /home/ubuntu/hosting/apps/songless/dist/. /var/www/html/songless/
 ```
 
 ## Generic SSL Setup
