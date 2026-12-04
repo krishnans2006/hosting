@@ -8,7 +8,7 @@ This repository handles my personal site and bot hosting on the cloud.
 | chesscordv2 | Discord Bot | Python -> Systemd |
 | gitcord | Discord Bot | Python -> Systemd |
 | tjcsl-discord-bot | Discord Bot | Python -> Systemd |
-| website | Website | Python -> Gunicorn (:5000) -> Systemd -> Nginx (:80, www.) |
+| website | Website | Python -> Gunicorn (:5000) -> Systemd -> Nginx (:80 -> :443, www.) |
 | vaultwarden | Website | Docker (:80 -> :3001) -> Systemd -> Nginx (:80 -> :443, vaultwarden.) |
 | atuin | Website | Docker (:8888 -> :3002) -> Systemd -> Nginx (:80 -> :443, atuin.) |
 | wakapi | Website | Docker (:3000 -> :3003) -> Systemd -> Nginx (:80 -> :443, waka.) |
