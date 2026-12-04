@@ -1,6 +1,6 @@
 services:
   koito:
-    image: gabehf/koito:latest
+    build: https://github.com/krishnans2006/koito.git
     container_name: koito
     restart: unless-stopped
     environment:
