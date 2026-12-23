@@ -13,6 +13,7 @@ This repository handles my personal site and bot hosting on the cloud.
 | atuin | Website | Docker (:8888 -> :3002) -> Systemd -> Nginx (:80 -> :443, atuin.) |
 | wakapi | Website | Docker (:3000 -> :3003) -> Systemd -> Nginx (:80 -> :443, waka.) |
 | koito | Website | Docker (:4110 -> :3004) -> Systemd -> Nginx (:80 -> :443, koito.) |
+| airtrail | Website | Docker (:3000 -> :3005) -> Systemd -> Nginx (:80 -> :443, airtrail.) |
 | songless | Static site | Vite build -> Nginx (:80 -> :443, songless.) |
 
 ## App Setup
@@ -95,6 +96,15 @@ docker compose up
 
 Secrets:
 - `.env` with `WAKAPI_PASSWORD_SALT=...`, `WAKAPI_MAIL_SMTP_PASS=...`, and `WAKAPI_DB_PASSWORD=...`
+
+### Airtrail
+
+```
+docker compose up
+```
+
+Secrets:
+- `.env` (see sample)
 
 ### Songless
 
