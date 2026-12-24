@@ -1,0 +1,20 @@
+server:
+  host: "0.0.0.0"
+  port: 8080
+
+database:
+  # Compose sets the host, port, database name, user, and password via FREEREPS_DB_*.
+  sslmode: "disable"
+
+tailscale:
+  enabled: false
+
+auth:
+  base_url: "https://freereps.krishy.dev"
+  methods: [password]
+
+accounts:
+  policy: closed
+
+ingest:
+  session_timezone: "America/New_York"

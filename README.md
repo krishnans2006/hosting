@@ -14,6 +14,7 @@ This repository handles my personal site and bot hosting on the cloud.
 | wakapi | Website | Docker (:3000 -> :3003) -> Systemd -> Nginx (:80 -> :443, waka.) |
 | koito | Website | Docker (:4110 -> :3004) -> Systemd -> Nginx (:80 -> :443, koito.) |
 | airtrail | Website | Docker (:3000 -> :3005) -> Systemd -> Nginx (:80 -> :443, airtrail.) |
+| freereps | Website | Docker (:8080 -> :3006) -> Systemd -> Nginx (:80 -> :443, freereps.) |
 | songless | Static site | Vite build -> Nginx (:80 -> :443, songless.) |
 
 ## App Setup
@@ -101,6 +102,16 @@ Secrets:
 
 ```
 docker compose up
+```
+
+Secrets:
+- `.env` (see sample)
+
+### FreeReps
+
+```
+docker compose up
+systemd-ask-password 'FreeReps login password' | docker compose exec -T freereps ./freereps auth create-user --admin krishnan
 ```
 
 Secrets:
